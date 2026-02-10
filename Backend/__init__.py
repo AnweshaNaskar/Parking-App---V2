@@ -32,7 +32,7 @@ def create_app():
 
     app.register_blueprint(auth_bp)
     app.register_blueprint(user_bp, url_prefix="/user")
-    app.register_blueprint("booking_bp", __name__, url_prefix="/bookings")
+    app.register_blueprint(booking_bp, url_prefix="/bookings")
     app.register_blueprint(admin_bp)
 
     return app
